@@ -10,7 +10,7 @@ Modern yapay zeka teknolojileri (Gelişmiş RAG, OpenAI dil modelleri ve Vektör
 - **Tam Güvenlik ve Uyolasyon:** Sisteme yüklediğiniz belgeler ve yaptığınız sohbetler sadece size aittir. JWT tabanlı güvenli kimlik doğrulama ile tam oturum izolasyonu sağlanır.
 - **Yönetim Paneli (Admin):** Sistem yöneticileri için, kayıtlı kullanıcıların ve tüm yüklenen dokümanların trafiğini denetleyebilecekleri raporlama arayüzü.
 
-## 🏗️ Teknoloji Yığını
+## 🏗️ Tech Stack
 
 - **Backend:** FastAPI, Python, SQLAlchemy (SQLite Database)
 - **Yapay Zeka (AI):** OpenAI (`gpt-4o-mini`, `text-embedding-3-small`), LangChain tabanlı RAG pipeline
@@ -70,7 +70,7 @@ Ayrıca yetkili arayüzünü incelemek isterseniz, sistem ayağa kalkarken otoma
 
 ## 📁 Proje Yapısı ve Görevleri
 
-\`\`\`text
+```text
 /
 ├── backend/                  # Sınırların çizildiği, iş mantığının yapıldığı API Kalbi
 │   ├── app/                  # RAG Mimarisi, endpointler ve PDF parse işlemleri
@@ -80,7 +80,7 @@ Ayrıca yetkili arayüzünü incelemek isterseniz, sistem ayağa kalkarken otoma
 │   ├── app/                  # Tüm sayfalar ve ekran akışları (Next.js)
 │   └── components/           # Tekrar kullanılabilen küçük arayüz blokları
 └── docker-compose.yml        # Parçaları bir araya getirip orkestra şefliği yapan dosya
-\`\`\`
+```
 
 ---
 
