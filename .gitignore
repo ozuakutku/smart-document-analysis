@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.pytest_cache/
+
+# Backend env/data
+backend/.env
+backend/app.db
+backend/data/
+
+# Node/Next
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+
+# Logs
+*.log

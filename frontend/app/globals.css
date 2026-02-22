@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --primary: 215 80% 21%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 214 32% 91%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 214 32% 91%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 215 80% 31%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214 32% 85%;
+  --input: 214 32% 85%;
+  --ring: 215 80% 21%;
+  --danger: 0 84% 60%;
+  --radius: 0.75rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(0, 52, 114, 0.08), transparent 45%),
+    radial-gradient(circle at 90% 10%, rgba(30, 80, 150, 0.06), transparent 40%),
+    linear-gradient(to bottom, #fcfdfe, #eff4fa);
+  min-height: 100vh;
+}
+
+.grid-overlay {
+  background-image: linear-gradient(rgba(0, 52, 114, 0.04) 1px, transparent 1px),
+    linear-gradient(to right, rgba(0, 52, 114, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
